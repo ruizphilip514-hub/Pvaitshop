@@ -80,12 +80,12 @@ var categories = [
             "Telegram Accounts",
             "LinkedIn Accounts",
             "Facebook Ads Accounts",
-            "SSN Number",
             "Instagram Accounts",
             "Facebook Video Selfie",
             " Twitter Accounts",
             "GitHub Account",
-            "Verified WeChat Account"
+            "Verified WeChat Account",
+            "SSN Number"
         ]
     },
     {
@@ -1231,7 +1231,7 @@ var products = [
         "display_title": "SSN Number",
         "slug": "ssn-number",
         "category": "Social",
-        "image": "/images/products/_ ssn-number (1).webp",
+        "image": "/images/products/Buy SSN Number (2).webp",
         "image_title": "Buy SSN Number",
         "min_price": 7,
         "max_price": 30,
